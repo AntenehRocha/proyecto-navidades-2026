@@ -11,7 +11,7 @@ export const auth = betterAuth({
         connectionString: process.env.DATABASE_URL,
     }),
 
-    trustedOrigins: ['http://localhost:4200'],
+    trustedOrigins: ['https://app.antenehrocha.xyz'],
 
     /**
 

@@ -28,7 +28,7 @@ export class Login {
       return;
     } else {
       this.http
-        .post('http://localhost:3005/enviarCorreo', {
+        .post('https://api.antenehrocha.xyz/enviarCorreo', {
           email: this.email,
           asunto: 'Nuevo inicio de sesion',
         })
