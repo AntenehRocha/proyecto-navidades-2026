@@ -1,0 +1,30 @@
+<div class="d-flex justify-content-center align-items-center min-vh-100">
+
+  <form class="card bg-dark w-50 d-flex flex-column gap-3 p-4 text-white" (ngSubmit)="registro()">
+
+    <div class="card-header">
+      <h4 class="card-title text-center"> Crear cuenta </h4>
+    </div>
+
+    <div class="card-body d-flex flex-column gap-3">
+
+      <label>Nombre</label>
+      <input type="text" class="form-control bg-dark text-white" name="name" [(ngModel)]="name">
+
+      <label>Correo electrónico</label>
+      <input type="email" class="form-control bg-dark text-white" name="email" [(ngModel)]="email">
+
+      <label>Contraseña</label>
+      <input type="password" class="form-control bg-dark text-white" name="password" [(ngModel)]="password">
+    </div>
+
+    <div class="card-footer d-flex flex-column gap-4 text-center">
+      <button type="submit" class="btn btn-outline-primary w-100 mt-3">
+        Enviar
+      </button>
+      <a class="link-info" routerLink="/login"> Ya tienes cuenta? </a>
+    </div>
+
+  </form>
+
+</div>
