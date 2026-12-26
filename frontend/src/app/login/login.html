@@ -1,15 +1,12 @@
 <div class="d-flex justify-content-center align-items-center min-vh-100">
 
-  <form class="card bg-dark w-50 d-flex flex-column gap-3 p-4 text-white">
+  <form class="card bg-dark w-50 d-flex flex-column gap-3 p-4 text-white" (ngSubmit)="login()">
 
     <div class="card-header">
-      <h4 class="card-title text-center"> Iniciar Sesion </h4>
+      <h4 class="card-title text-center"> Inciar Sesion </h4>
     </div>
 
     <div class="card-body d-flex flex-column gap-3">
-
-      <label>Nombre</label>
-      <input type="text" class="form-control bg-dark text-white" name="name" [(ngModel)]="name">
 
       <label>Correo electrónico</label>
       <input type="email" class="form-control bg-dark text-white" name="email" [(ngModel)]="email">
@@ -18,10 +15,12 @@
       <input type="password" class="form-control bg-dark text-white" name="password" [(ngModel)]="password">
     </div>
 
-    <div class="card-footer">
-      <button type="button" (click)="registro()" class="btn btn-outline-primary w-100 mt-3">
-        Iniciar sesión
+    <div class="card-footer d-flex flex-column gap-4 text-center">
+      <button type="submit" class="btn btn-outline-primary w-100 mt-3">
+        Iniciar sesion
       </button>
+
+      <a class="link-info" routerLink="/registro"> No tienes cuenta? </a>
     </div>
 
   </form>
