@@ -1,14 +1,27 @@
-<div class="card bg-dark p-4 m-5">
-  <div class="card-header">
-    <h4 class="card-title text-info"> Datos del usuario </h4>
-  </div>
-  <div class="card-body">
-    <p class="text-info">Nombre: {{ nombre() }} </p>
-    <p class="text-info">Email: {{ email() }}</p>
-    <p class="text-info">ID: {{ id() }}</p>
-    <p class="text-info">Fecha de registro: {{ horaRegistro() }}</p>
-  </div>
-  <div class="card-footer">
-    <button class="btn btn-outline-primary mt-4" (click)="cerrarSesion()"> Cerrar sesion</button>
-  </div>
-</div>
+<main class="dashboard">
+  <section class="dashboard-panel" aria-labelledby="dashboard-title">
+    <header class="dashboard-header">
+      <h1 id="dashboard-title">Datos de tu cuenta</h1>
+      <button class="action action--secondary" type="button" (click)="cerrarSesion()">Cerrar sesión</button>
+    </header>
+
+    <dl class="account-grid">
+      <div>
+        <dt>Nombre</dt>
+        <dd>{{ nombre() }}</dd>
+      </div>
+      <div>
+        <dt>Correo electrónico</dt>
+        <dd>{{ email() }}</dd>
+      </div>
+      <div>
+        <dt>ID de usuario</dt>
+        <dd class="account-id">{{ id() }}</dd>
+      </div>
+      <div>
+        <dt>Fecha de registro</dt>
+        <dd>{{ horaRegistro() }}</dd>
+      </div>
+    </dl>
+  </section>
+</main>

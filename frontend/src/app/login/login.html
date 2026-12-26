@@ -1,28 +1,21 @@
-<div class="d-flex justify-content-center align-items-center min-vh-100">
+<main class="auth-page">
+  <form class="auth-panel" aria-labelledby="login-title" (ngSubmit)="login()">
+    <header class="auth-heading">
+      <h1 id="login-title">Iniciar sesión</h1>
+    </header>
 
-  <form class="card bg-dark w-50 d-flex flex-column gap-3 p-4 text-white" (ngSubmit)="login()">
-
-    <div class="card-header">
-      <h4 class="card-title text-center"> Inciar Sesion </h4>
+    <div class="auth-fields">
+      <div class="auth-field">
+        <label for="login-email">Correo electrónico</label>
+        <input id="login-email" type="email" name="email" autocomplete="username" [(ngModel)]="email">
+      </div>
+      <div class="auth-field">
+        <label for="login-password">Contraseña</label>
+        <input id="login-password" type="password" name="password" autocomplete="current-password" [(ngModel)]="password">
+      </div>
     </div>
 
-    <div class="card-body d-flex flex-column gap-3">
-
-      <label>Correo electrónico</label>
-      <input type="email" class="form-control bg-dark text-white" name="email" [(ngModel)]="email">
-
-      <label>Contraseña</label>
-      <input type="password" class="form-control bg-dark text-white" name="password" [(ngModel)]="password">
-    </div>
-
-    <div class="card-footer d-flex flex-column gap-4 text-center">
-      <button type="submit" class="btn btn-outline-primary w-100 mt-3">
-        Iniciar sesion
-      </button>
-
-      <a class="link-info" routerLink="/registro"> No tienes cuenta? </a>
-    </div>
-
+    <button class="action action--primary" type="submit">Iniciar sesión</button>
+    <p class="auth-footer">¿No tienes cuenta? <a routerLink="/registro">Crear cuenta</a></p>
   </form>
-
-</div>
+</main>
