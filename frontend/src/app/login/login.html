@@ -1,0 +1,29 @@
+<div class="d-flex justify-content-center align-items-center min-vh-100">
+
+  <form class="card bg-dark w-50 d-flex flex-column gap-3 p-4 text-white">
+
+    <div class="card-header">
+      <h4 class="card-title text-center"> Iniciar Sesion </h4>
+    </div>
+
+    <div class="card-body d-flex flex-column gap-3">
+
+      <label>Nombre</label>
+      <input type="text" class="form-control bg-dark text-white" name="name" [(ngModel)]="name">
+
+      <label>Correo electrónico</label>
+      <input type="email" class="form-control bg-dark text-white" name="email" [(ngModel)]="email">
+
+      <label>Contraseña</label>
+      <input type="password" class="form-control bg-dark text-white" name="password" [(ngModel)]="password">
+    </div>
+
+    <div class="card-footer">
+      <button type="button" (click)="registro()" class="btn btn-outline-primary w-100 mt-3">
+        Iniciar sesión
+      </button>
+    </div>
+
+  </form>
+
+</div>
